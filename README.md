@@ -40,11 +40,12 @@ The required environment dependencies are listed in `requirements.txt`.
 Please kindly cite our paper if you find our method or code useful:
 
 ```
-@article{zhu2024menti,
-  title={MeNTi: Bridging Medical Calculator and LLM Agent with Nested Tool Calling},
-  author={Zhu, Yakun and Wei, Shaohang and Wang, Xu and Xue, Kui and Zhang, Xiaofan and Zhang, Shaoting},
-  journal={arXiv preprint arXiv:2410.13610},
-  year={2024}
+@inproceedings{zhu2025menti,
+  title={Menti: Bridging medical calculator and llm agent with nested tool calling},
+  author={Zhu, Yakun and Wei, Shaohang and Wang, Xu and Xue, Kui and Zhang, Shaoting and Zhang, Xiaofan},
+  booktitle={Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)},
+  pages={5097--5116},
+  year={2025}
 }
 ```
 
